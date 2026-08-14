@@ -1,8 +1,8 @@
 ---
 name: orca-race
 description: >-
-  同一プロンプトを複数Orcaエージェントへ並列投入する。orca-race、
-  マルチモデル並列、codex+claude、並列比較、best-of-nのときに使う。
+  同一プロンプトを複数Orcaエージェントへ並列投入する（orca-race、
+  マルチモデル並列、codex+claude、並列比較、best-of-n）
 ---
 
 # orca-race
@@ -34,7 +34,8 @@ orca orchestration worker-start --task <id> --worktree <wt> [--name <slug>] \
   --agent <a> [--model <m>] [--effort <e>] [--setup run] --json
 # その後:
 orca orchestration check --wait --types worker_done,escalation,question --timeout-ms 900000 --json
-# worker_doneごとにworker-release（保持指示があればretain）。全員完了まで待つ
+# worker_doneごとにworker-release（保持指示があればretain）
+# 全員完了まで待つ
 ```
 
 - 1ワーカー=1タスク
