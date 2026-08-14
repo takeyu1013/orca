@@ -8,37 +8,10 @@ description: >-
 # orca-race
 
 - 先に`orca skills get orchestration`を読む
-- CLIは`orca`
-- `--json`推奨
-
-## プリセット（編集する）
-
-| key     | workers                                    |
-| ------- | ------------------------------------------ |
-| cc      | claude/--model opus/--effort high ; cursor |
-| default | =cc                                        |
-
-- ユーザー文面=`$TASK`
-- 未知キーは確認
-- ファイル変更あり->`new-top-level`
-- なければ`current`
-
-## 実行
-
-```bash
-orca status --json
-orca orchestration run-create --objective "race:$KEY" --json
-# ワーカーごと:
-orca orchestration task-create --spec "$TASK" --json
-orca orchestration worker-start --task <id> --worktree <wt> [--name <slug>] \
-  --agent <a> [--model <m>] [--effort <e>] [--setup run] --json
-# その後:
-orca orchestration check --wait --types worker_done,escalation,question --timeout-ms 900000 --json
-# worker_doneごとにworker-release（保持指示があればretain）
-# 全員完了まで待つ
-```
-
-- 1ワーカー=1タスク
-- startを全部してからwait
-- 結果を要約
-- マージは指示があるときだけ
+- 各ワーカーは`--worktree new-child`（必ず新規ワークスペース）
+- `--name`は必須
+  - 接頭辞なしのケバブケースのみ（例: `orca-race-smoke-claude`）
+  - `feat/`や`fix/`は付けない
+    - OrcaのBranch Prefixが付けるため重複する
+- 完了後は`worker-retain`
+  - サイドバーで途中経過・結果を確認するため。`worker-release`しない
