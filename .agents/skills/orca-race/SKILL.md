@@ -2,7 +2,7 @@
 name: orca-race
 description: >-
   同一プロンプトを複数Orcaエージェントへ並列投入する。orca-race、
-  マルチモデル並列、codex+claude、並列比較、best-of-n のときに使う。
+  マルチモデル並列、claude+cursor、並列比較、best-of-n のときに使う。
 ---
 
 # orca-race
@@ -11,10 +11,10 @@ description: >-
 
 ## プリセット（編集する）
 
-| key     | workers                                                                 |
-| ------- | ----------------------------------------------------------------------- |
-| cc      | claude/--model opus/--effort high ; codex/--model gpt-5.5/--effort high |
-| default | =cc                                                                     |
+| key     | workers                                            |
+| ------- | -------------------------------------------------- |
+| cc      | claude/--model opus/--effort high ; cursor         |
+| default | =cc                                                |
 
 ユーザー文面 = `$TASK`。未知キーは確認。ファイル変更あり → `new-top-level`、なければ `current`。
 
