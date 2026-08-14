@@ -30,8 +30,8 @@ https://www.onorca.dev
 
 画面上部（ロゴの右側〜中央付近）にある **Docs** リンクをクリックします。
 
-| 位置の目安 | 隣のメニュー |
-| --- | --- |
+| 位置の目安                     | 隣のメニュー         |
+| ------------------------------ | -------------------- |
 | ヘッダー左寄りのテキストリンク | 右隣は **Changelog** |
 
 拡大表示:
@@ -58,8 +58,8 @@ https://www.onorca.dev/docs
 
 ## まとめ
 
-1. [https://www.onorca.dev](https://www.onorca.dev) を開く  
-2. ヘッダーの **Docs**（赤い枠）をクリック  
-3. [https://www.onorca.dev/docs](https://www.onorca.dev/docs) が表示されれば完了  
+1. [https://www.onorca.dev](https://www.onorca.dev) を開く
+2. ヘッダーの **Docs**（赤い枠）をクリック
+3. [https://www.onorca.dev/docs](https://www.onorca.dev/docs) が表示されれば完了
 
 > **補足（狭い画面）:** スマホなどではヘッダーの Docs が折りたたまれていることがあります。その場合はメニュー（ハンバーガー）を開いてから **Docs** を選んでください。

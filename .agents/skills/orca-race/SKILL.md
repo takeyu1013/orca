@@ -11,10 +11,10 @@ description: >-
 
 ## プリセット（編集する）
 
-| key | workers |
-|-----|---------|
-| cc | claude/--model opus/--effort high ; codex/--model gpt-5.5/--effort high |
-| default | =cc |
+| key     | workers                                                                 |
+| ------- | ----------------------------------------------------------------------- |
+| cc      | claude/--model opus/--effort high ; codex/--model gpt-5.5/--effort high |
+| default | =cc                                                                     |
 
 ユーザー文面 = `$TASK`。未知キーは確認。ファイル変更あり → `new-top-level`、なければ `current`。
 
